@@ -49,6 +49,8 @@ class PDFRetrievalSystem:
         
         # Initialize ChromaDB
         try:
+            print("i am just before connecting ")
+            # print(chromadb.heartbeat())
             self.chroma_client = chromadb.PersistentClient(path=vector_db_path)
             print("✓ Connected to vector database")
         except Exception as e:

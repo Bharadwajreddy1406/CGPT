@@ -14,7 +14,7 @@ import lmstudio as lms
 
 # Page configuration
 st.set_page_config(
-    page_title="RAG Document Q&A System",
+    page_title="Compliance GPT -- Q&A System",
     page_icon="📚",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -243,7 +243,7 @@ def main():
     initialize_session_state()
     
     # Header
-    st.markdown('<h1 class="main-header">📚 RAG Document Q&A System</h1>', unsafe_allow_html=True)
+    st.markdown('<h1 class="main-header">📚 Compliance GPT -- Q&A System</h1>', unsafe_allow_html=True)
     
     # Sidebar
     with st.sidebar:
@@ -390,7 +390,7 @@ def main():
     if not st.session_state.db_connected:
         st.markdown("""
         <div class="info-box">
-            <h3>👋 Welcome to the RAG Document Q&A System!</h3>
+            <h3>👋 Welcome to the Compliance GPT -- Q&A System!</h3>
             <p>To get started:</p>
             <ol>
                 <li>Connect to your vector database using the sidebar</li>
